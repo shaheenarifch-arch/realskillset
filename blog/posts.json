@@ -96,5 +96,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.41
+  },
+  {
+    "keyword": "how to improve communication skills at work",
+    "title": "How to Improve Communication Skills at Work: Guide",
+    "description": "Learn how to improve communication skills at work with a step-by-step plan, common mistakes to avoid, troubleshooting tips, and optional course ideas.",
+    "file": "how-to-improve-communication-skills-at-work.html",
+    "date": "2026-12-18",
+    "archetype": "how_to",
+    "archetype_confidence": 0.94,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.25
   }
 ]
