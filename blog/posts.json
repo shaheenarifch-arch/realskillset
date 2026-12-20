@@ -110,5 +110,13 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 9.25
+  },
+  {
+    "keyword": "ai skills in healthcare",
+    "title": "20 Essential AI Skills in Healthcare: Complete Practical Guide",
+    "description": "Explore 20 modern AI skills healthcare professionals need, from clinical data and LLMs to PHI privacy, FHIR, AI governance, GPUs, evaluation, and real-world implementation.",
+    "file": "modern-ai-skills-in-healthcare.html",
+    "date": "2026-12-19",
+    "archetype": "guide"
   }
 ]
